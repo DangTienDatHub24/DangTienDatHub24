@@ -1,12 +1,10 @@
 # Hi 👋, I'm Đặng Tiến Đạt
 
-**Aspiring Web Developer | Open to Internship Opportunities**
+**Aspiring Web Developer**
 
 - 🎯 I'm looking for a **Web Developer Internship**.
-- 💻 I build projects with **Java, Spring Boot, React & TypeScript**.
-- 🛒 I contributed catalog APIs, statistics, and About Us / return-request pages to [Stationery Store](https://github.com/MinhKiet05/stationery-store), a team project.
-- 🌱 I'm strengthening my **REST API, SQL & React** skills and exploring **React Native**.
-- 📂 More projects: [Chefify](https://github.com/DangTienDatHub24/REACT-TUAN9) · [Bookstore Mobile](https://github.com/DangTienDatHub24/DangTienDat_23683961_LTTBDD_Day9) · [All repositories](https://github.com/DangTienDatHub24?tab=repositories).
+- 🌱 I'm learning **Java, Spring Boot, React & React Native**.
+- 📂 Explore my projects [here](https://github.com/DangTienDatHub24?tab=repositories).
 
 **Connect with me:**
 
